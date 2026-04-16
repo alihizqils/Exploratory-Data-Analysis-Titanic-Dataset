@@ -1,0 +1,9 @@
+# Library folder
+venv/
+env/
+__pycache__/
+.ipynb_checkpoints/
+
+# Sistem
+.DS_Store
+Thumbs.db
